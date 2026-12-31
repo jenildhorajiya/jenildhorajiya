@@ -1,5 +1,3 @@
-<img align="right" width="112" alt="Jenil Dhorajiya" src="https://github.com/user-attachments/assets/4adc657b-1244-434b-8e81-da88e9653d04">
-
 # Hi, I’m Jenil Dhorajiya 👋
 
 **Software Engineer · Distributed Systems & Applied AI**
@@ -32,4 +30,4 @@ I built a video meeting app where you can invite a custom AI agent into a live c
 
 ---
 
-Away from the keyboard, I’m usually up for a game of soccer. I used to lead the 120-member Ravens Soccer Club at NMIMS.
+Away from the keyboard, I’m usually up for a game of soccer.
