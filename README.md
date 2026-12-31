@@ -1,18 +1,16 @@
 # Hi, I’m Jenil Dhorajiya 👋
 
-**Software Engineer · Distributed Systems & Applied AI**
+**Software Engineer | Full-Stack Development, AI & Automation**
 
-I build backend systems and AI tools. One question keeps pulling me back to both fields. When a request crosses several services and fails, how do we know where it went wrong?
+I love building web apps and AI tools that take repetitive work off people’s plates. Whether I’m designing a backend service or building an interface, I enjoy figuring out how to make complex tasks feel simple.
 
 🎓 MS in Computer Science · Arizona State University
 
-## Selected projects
+## Featured Projects
 
 ### [AI Incident Investigator ↗](https://github.com/jenildhorajiya/ai-incident-investigator)
 
 I built a checkout system with four services, introduced failures, and gave an AI agent access to logs, traces, and runbooks. You can replay each investigation and check the evidence behind the diagnosis.
-
-> **What surprised me** — On six held-out incidents, simple rules identified the cause in five cases, beating both AI approaches. [See the results and where the models struggled →](https://github.com/jenildhorajiya/ai-incident-investigator/blob/main/docs/phase-6.md)
 
 `Python` `FastAPI` `LangGraph` `PostgreSQL` `Next.js`
 
